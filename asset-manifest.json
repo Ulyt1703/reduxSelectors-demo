@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/reduxSelectors-demo/static/css/main.d92eb368.css",
+    "main.js": "/reduxSelectors-demo/static/js/main.e9d30e84.js",
+    "index.html": "/reduxSelectors-demo/index.html",
+    "main.d92eb368.css.map": "/reduxSelectors-demo/static/css/main.d92eb368.css.map",
+    "main.e9d30e84.js.map": "/reduxSelectors-demo/static/js/main.e9d30e84.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d92eb368.css",
+    "static/js/main.e9d30e84.js"
+  ]
+}
